@@ -1,0 +1,8 @@
+{
+  "name": "KINETIC Workouts",
+  "short_name": "KINETIC",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507"
+}
